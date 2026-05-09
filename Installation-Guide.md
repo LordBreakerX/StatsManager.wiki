@@ -5,6 +5,13 @@ For additional details, refer to the official Unity documentation:
 
 ---
 
+## Requirements
+
+- Unity with UPM Git dependency support enabled.
+- Internet connection for downloading the package and updates.
+
+---
+
 ## Installing the Package
 
 1. Open your Unity project.
@@ -19,14 +26,6 @@ https://github.com/LordBreakerX/StatsManager.git?path=/Packages/com.nathanielh20
 ```
 
 6. Click **Install**.
-
----
-
-## Requirements
-
-- Unity with UPM Git dependency support enabled.
-- Internet connection for downloading the package and updates.
-
 ---
 
 ## Updating the Package
