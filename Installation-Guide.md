@@ -7,7 +7,7 @@ For additional details, refer to the official Unity documentation:
 
 ## Requirements
 
-- Unity with UPM Git dependency support enabled.
+- Unity Engine
 - Internet connection for downloading the package and updates.
 
 ---
