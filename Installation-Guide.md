@@ -5,13 +5,6 @@ For additional details, refer to the official Unity documentation:
 
 ---
 
-## Requirements
-
-- Unity Engine
-- Internet connection for downloading the package and updates.
-
----
-
 ## Installing the Package
 
 1. Open your Unity project.
