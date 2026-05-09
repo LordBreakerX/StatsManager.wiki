@@ -41,7 +41,7 @@ This guide includes:
 Shows how to update and modify stats through code using both:
 
 - Stat Profiles
-- Stat Profiles Assets
+- Stat Profile Assets
 
 Also includes examples for:
 
