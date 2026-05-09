@@ -1,1 +1,6 @@
-Welcome to the StatsManager wiki!
+# Getting Started
+
+
+# Installation instructions
+
+
