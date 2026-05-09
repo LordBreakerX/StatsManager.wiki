@@ -1,6 +1,6 @@
+# Installation instructions
+
 # Getting Started
 
-
-# Installation instructions
 
 
