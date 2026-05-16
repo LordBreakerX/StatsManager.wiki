@@ -16,10 +16,10 @@ After creating a Stat Profiles asset, you can open the Stat Editor in either of 
 # Using the Stat Editor
 The stat editor is the way to create
 
+## Stat Profile Templates
+
 ## Stat Profile
 
 ## Stat
 
 ## Stat Modifiers
-
-## Stat Profile Templates
