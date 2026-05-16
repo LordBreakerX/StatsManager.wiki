@@ -1,5 +1,7 @@
 # Creating Stat Profiles
-Stat profiles can be created through the **Create Asset Menu** in the project Window (Create > Stat Profiles). The Stat Profiles Asset has the stats for a single object and the profiles act as ways to have different difficulty settings for the object.   
+Stat Profiles can be created from the Create Asset menu in the Project window (Create > Stat Profiles).
+
+A Stat Profile asset contains the stats for a single object. Multiple profiles can then be used to define different variations or difficulty settings for that object. 
 
 ***
 
@@ -9,9 +11,12 @@ After creating an stat profiles asset you are able to open the stat editor by ei
 ***
 
 # Using the Stat Editor
+The stat editor is the way to create
 
 ## Stat Profile
 
 ## Stat
 
 ## Stat Modifiers
+
+## Stat Profile Templates
