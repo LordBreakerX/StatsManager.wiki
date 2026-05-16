@@ -9,3 +9,9 @@ After creating an stat profiles asset you are able to open the stat editor by ei
 ***
 
 # Using the Stat Editor
+
+## Stat Profile
+
+## Stat
+
+## Stat Modifiers
