@@ -8,8 +8,8 @@ A Stat Profile asset contains the stats for a single object. Multiple profiles c
 # Opening the Stat Editor
 After creating a Stat Profiles asset, you can open the Stat Editor in either of the following ways:
 
-Double-click the asset in the Project window.
-Select the asset and click the Open Stat Editor button in the Inspector.
+* Double-click the asset in the Project window.
+* Select the asset and click the Open Stat Editor button in the Inspector.
 
 ***
 
