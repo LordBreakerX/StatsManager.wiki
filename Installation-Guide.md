@@ -1,7 +1,7 @@
 This package can be installed directly through Unity's Package Manager using a Git URL.
 
 For additional details, refer to the official Unity documentation:
-[Install a UPM package from a Git URL](https://docs.unity3d.com/6000.4/Documentation/Manual/upm-ui-giturl.html)](https://docs.unity3d.com/6000.4/Documentation/Manual/upm-ui-giturl.html)
+[Install a UPM package from a Git URL](https://docs.unity3d.com/6000.4/Documentation/Manual/upm-ui-giturl.html)
 
 ---
 
