@@ -24,5 +24,7 @@ The stat editor is how you are able to create and customize stat profiles and th
 
 ## Stat Properties
 
-### Basic Properties
+### ID
+### Type
+### Base Value
 ### Stat Modifiers
