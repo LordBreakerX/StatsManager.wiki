@@ -16,10 +16,13 @@ After creating a Stat Profiles asset, you can open the Stat Editor in either of 
 # Using the Stat Editor
 The stat editor is how you are able to create and customize stat profiles and their stats. The following covers the different parts that make up the stats editor.
 
-### Stat Profile Templates
+## Stat Profile Templates
 
-### Stat Profiles
+## Stat Profiles
 
-### Stats
+## Stats
 
-### Stat Properties
+## Stat Properties
+
+### Basic Properties
+### Stat Modifiers
