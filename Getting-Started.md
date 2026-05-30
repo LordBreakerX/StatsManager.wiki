@@ -13,10 +13,11 @@ After creating a Stat Profiles asset, you can open the Stat Editor in either of 
 
 ***
 
-# Using the Stat Editor
+# Sections of the editor
 The stat editor is how you are able to create and customize stat profiles and their stats. The following covers the different parts that make up the stats editor.
 
 ## Stat Profile Templates
+Templates allows the player
 
 ## Stat Profiles
 
