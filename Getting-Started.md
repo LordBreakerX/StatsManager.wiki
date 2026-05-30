@@ -1,41 +1,65 @@
 # Creating Stat Profiles
-Stat Profiles can be created from the Create Asset menu in the Project window (Create > Stat Profiles).
 
-A Stat Profile asset contains the stats for a single object. Multiple profiles can then be used to define different variations or difficulty settings for that object. 
+Stat Profiles can be created from the **Create Asset** menu in the Project window:
 
-***
+**Create → Stat Profiles**
+
+A Stat Profile asset contains the stats for a single object. Multiple profiles can be created for the same object, allowing you to define different variations, configurations, or difficulty settings.
+
+---
 
 # Opening the Stat Editor
-After creating a Stat Profiles asset, you can open the Stat Editor in either of the following ways:
 
-* Double-click the asset in the Project window.
-* Select the asset and click the Open Stat Editor button in the Inspector.
+After creating a Stat Profile asset, you can open the **Stat Editor** in either of the following ways:
 
-***
+- Double-click the asset in the **Project** window.
+- Select the asset and click **Open Stat Editor** in the **Inspector**.
 
-# Sections of the editor
-The stat editor is how you are able to create and customize stat profiles and their stats. The following covers the different parts that make up the stats editor.
+---
+
+# Editor Overview
+
+The Stat Editor is used to create and manage Stat Profiles and their associated stats. The following sections describe the different areas of the editor.
 
 ## Stat Profile Templates
-At the top left of the editor you can select, create, edit, duplicate or delete profile templates. Whenever a profile is created when a template has been selected will have all of the templates stats added to the profile. It allows for eaasily adding all the stats that you know a profiles asset will contained regularly. 
+
+Located in the top-left corner of the editor, Stat Profile Templates allow you to create, edit, duplicate, and delete reusable profile configurations.
+
+When a new Stat Profile is created while a template is selected, all stats defined in that template are automatically added to the profile. Templates are useful when multiple profiles share a common set of stats, reducing repetitive setup and ensuring consistency.
 
 ## Stat Profiles
-Stat profiles allows for defining a list of stats and can very from each other. It makes it easy to add things like difficulty modes to the game. You can also create a profile template from a stat profile by right clicking it and and clicking "Create Profile Template".
+
+Stat Profiles define collections of stats that can vary from one profile to another. This makes it easy to create different gameplay configurations, such as difficulty levels, character variants, or enemy types.
+
+You can create a template from an existing Stat Profile by right-clicking the profile and selecting **Create Profile Template**.
 
 ## Stats
-Stats are the main data structure used by the stat manager.
+
+Stats are the core data structures managed by the Stat Manager. Each Stat Holder can have an active Stat Profile, and scripts can access the Stat Holder to retrieve the current value of a stat.
 
 ## Stat Properties
-The properties section of the editor will display all of the editable fields of a stat. It contains the following properties you can edit.
+
+The **Properties** section displays all editable settings for the currently selected stat.
 
 ### Stat ID
-The identifir of the stat that will be used when you want to get the value of the stat.
+
+The unique identifier used to reference and retrieve the stat's value through code.
 
 ### Stat Type
-The type of the stat. The stat can be either a intger or a floating point number. Other data types are not supported with the stat editor.
+
+The data type of the stat. Supported types are:
+
+- Integer
+- Floating Point
+
+Other data types are not currently supported by the Stat Editor.
 
 ### Base Value
-The starting value of the stat that will be changed depending on the stat modifiers applied to the stat.
+
+The starting value of the stat before any modifiers are applied.
 
 ### Stat Modifiers
-A foldout list that contains all stat modifiers that have been added to the current stat. Modifiers will affect the value returned when getting the value of a stat. For example, a user could create a custom enemies killed modifer that increases the value the more enemies that are killed in the game.
+
+A foldout list containing all modifiers currently applied to the selected stat.
+
+Modifiers affect the final value returned when the stat is queried. For example, you could create a custom **Enemies Killed** modifier that increases a stat's value based on the number of enemies defeated during gameplay.
